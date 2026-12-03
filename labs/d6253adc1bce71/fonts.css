@@ -1,0 +1,17 @@
+@font-face {
+  font-family: Barlow; font-style: normal; font-weight: 500; font-display: swap;
+  src: url('./fonts/barlow-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: Barlow; font-style: normal; font-weight: 600; font-display: swap;
+  src: url('./fonts/barlow-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans'; font-style: normal; font-weight: 400 600; font-display: swap;
+  src: url('./fonts/dm-sans.woff2') format('woff2');
+}
+@font-face {
+  font-family: Vazirmatn; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url('./fonts/vazirmatn.woff2') format('woff2');
+  unicode-range: U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF;
+}
