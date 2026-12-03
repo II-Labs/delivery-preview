@@ -1,0 +1,37 @@
+:root {
+  --font: 'DM Sans',system-ui,sans-serif;
+  --surface: var(--lab-canvas);
+  --paper: var(--lab-surface);
+  --ink: var(--lab-foreground);
+  --muted: var(--lab-muted);
+  --accent: var(--lab-foreground);
+  --accent-ink: var(--lab-canvas);
+  --line: var(--lab-line);
+  --tint: var(--lab-inset);
+}
+body { background: var(--surface); }
+.site-header { background: var(--lab-glass); }
+.site-header, .theme-toggle { border-color: var(--line); }
+::selection { background: var(--lab-selection); color: var(--ink); }
+.green-button { background: var(--lab-inset); color: var(--ink); border-color: var(--line); }
+.green-button:hover { background: var(--lab-aura); }
+.button-primary, .header-cta { background: var(--lab-primary); color: var(--lab-primary-ink); }
+.button-primary:hover, .header-cta:hover { background: var(--lab-primary-hover); }
+.builder-error { color: var(--lab-error); }
+.theme-toggle {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 100px;
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.theme-toggle:hover { background: var(--tint); }
+@media (max-width: 760px) {
+  .header-actions { gap: 8px; }
+  .header-inner .theme-toggle { padding-inline: 10px; }
+}
+
+#try { position:relative; }

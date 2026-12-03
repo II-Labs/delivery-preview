@@ -1,0 +1,29 @@
+.account-frame { padding-block-start:clamp(36px,6vw,80px); }
+.auth-frame { max-width:32rem; margin-inline:auto; }
+.account-heading { display:flex; flex-wrap:wrap; align-items:start; justify-content:space-between; gap:12px; margin-block-end:24px; padding-inline:0; }
+.auth-frame>p:last-child { margin-block-start:12px; }
+.account-heading h1 { font-size:clamp(2.5rem,5vw,4.2rem); }
+.account-heading p,.account-pane p { margin-block:8px 0; color:var(--lab-muted); }
+.account-layout { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(0,1fr); align-items:start; gap:20px; }
+.account-stack { display:grid; gap:20px; min-width:0; }
+.account-pane { padding:clamp(16px,3vw,26px); min-width:0; }
+.account-pane h2 { font-size:1.55rem; margin-block-end:10px; }
+.account-pane hr { border:0; border-block-start:1px solid var(--lab-line); margin-block:24px; }
+.account-pane form { margin-block-start:14px; }
+.account-alternate { margin-block-start:16px; }
+.account-alternate summary { cursor:pointer; padding-block:8px; }
+.account-pane form p { margin:0; }
+.account-list { list-style:none; margin:12px 0; padding:0; }
+.account-list>li { padding-block:14px; border-block-start:1px solid var(--lab-line); overflow-wrap:anywhere; }
+.account-list>li>p { margin-block:4px 0; }
+.account-list .actions,.key-reveal .actions { margin-block-start:8px; }
+.key-reveal { border:1px solid var(--lab-focus); border-radius:12px; padding:12px; margin-block:12px; }
+.account-table { overflow:auto; }
+.account-table table { width:100%; text-align:start; border-collapse:collapse; }
+.account-table th,.account-table td { text-align:start; padding:10px; border-block-end:1px solid var(--lab-line); }
+.project-chips { min-width:0; border:0; padding:0; display:flex; flex-wrap:wrap; gap:7px; }
+.project-chips label { display:inline-flex; align-items:center; gap:6px; border-radius:20px; padding:5px 8px; border:1px solid var(--lab-line); cursor:pointer; }
+.project-chips input { width:auto; min-height:0; }
+.project-chips label:has(:checked) { border-color:var(--lab-focus); }
+.account-table td:first-child { overflow-wrap:anywhere; }
+@media(max-width:760px) { .account-layout { grid-template-columns:1fr; } }
